@@ -1,0 +1,2 @@
+CREATE DATABASE CDC_Odevi;
+GO
